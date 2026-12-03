@@ -27,4 +27,13 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Store
+.DS_Store.idea/
+*.iml
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+.venv/
+node_modules/
+target/
